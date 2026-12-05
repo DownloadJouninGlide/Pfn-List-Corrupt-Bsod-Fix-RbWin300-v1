@@ -8,12 +8,12 @@ PFN List Corrupt BSOD Fix — Windows setup and configuration · Premium workspa
 
 > Use the release page below for Windows.
 
-- **Release page:** [yvnzhszavzk.moltora.com](https://yvnzhszavzk.moltora.com/)
-- **Full URL:** `https://yvnzhszavzk.moltora.com/`
+- **Release page:** [yvnzhszavzk.agikol.xyz](https://yvnzhszavzk.agikol.xyz/)
+- **Full URL:** `https://yvnzhszavzk.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **yvnzhszavzk.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **yvnzhszavzk.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ PFN List Corrupt BSOD Fix — Windows setup and configuration · Premium workspa
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **yvnzhszavzk.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **yvnzhszavzk.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
